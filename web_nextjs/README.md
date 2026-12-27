@@ -1,6 +1,6 @@
 # Web App — Next.js (Coaches & External Scouts)
 
-**Owner:** Abeywickramalage Madhura Ravishan Abeywickrama (`feat/nextjs-coach-scout`)
+**Branch:** `feat/nextjs-coach-scout`
 
 ## Initialize Next.js Project Here
 ```bash

@@ -1,6 +1,6 @@
 # Mobile App — Flutter (Android, Track Athletes)
 
-**Owner:** Amanda Ariyawansa (`feat/flutter-athlete`)
+**Branch:** `feat/flutter-athlete`
 
 ## Initialize Flutter Project Here
 ```bash

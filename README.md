@@ -6,22 +6,22 @@ Built for **SpiritX 2.0** by **Team BackTrack** (University of Moratuwa).
 
 ## Architecture (Hybrid Monorepo)
 
-| Folder | Stack | Owner | Audience |
+| Folder | Stack | Track | Audience |
 |---|---|---|---|
-| `backend/` | Python FastAPI + Supabase (PostgreSQL & Storage) | Inusha *(Core & Load Engine)*, Raneesha *(Vision)*, Madhura *(LLM)* | Shared API for all clients |
-| `mobile_flutter/` | Flutter (Android) | Amanda | Track Athletes |
-| `web_nextjs/` | Next.js + Tailwind CSS | Madhura | Track Coaches & External Scouts |
-| `sample_data/` | Seed scripts & local test clips *(videos gitignored)* | Raneesha & Inusha | Dev & Demo |
+| `backend/` | Python FastAPI + Supabase (PostgreSQL & Storage) | Backend Core, Load Engine, Vision & LLM | Shared API for all clients |
+| `mobile_flutter/` | Flutter (Android) | Mobile App | Track Athletes |
+| `web_nextjs/` | Next.js + Tailwind CSS | Web App | Track Coaches & External Scouts |
+| `sample_data/` | Seed scripts & local test clips *(videos gitignored)* | Data & Testing | Dev & Demo |
 | `docs/` | API contract & architecture notes | All | Parallel development |
 
 ## Parallel Branching Model
 
 Never commit directly to `main`. Each teammate works on their own branch and opens a Pull Request into `main`:
 
-- `feat/backend-core` — **Inusha** (FastAPI core, DB schema, JWT/RBAC, 2-layer privacy, `load_engine.py`, storage, deployment)
-- `feat/vision-engine` — **Raneesha** (`backend/app/services/vision_engine.py`, track gait/sprint rules, test clips)
-- `feat/flutter-athlete` — **Amanda** (`mobile_flutter/` — Athlete dashboard, Form Check camera guide & upload, Passport)
-- `feat/nextjs-coach-scout` — **Madhura** (`web_nextjs/` — Coach & Scout portals + `backend/app/services/llm_service.py`)
+- `feat/backend-core` — **Backend Core & Load Engine** (FastAPI core, DB schema, JWT/RBAC, 2-layer privacy, `load_engine.py`, storage, deployment)
+- `feat/vision-engine` — **AI Vision & Track Biomechanics** (`backend/app/services/vision_engine.py`, track gait/sprint rules, test clips)
+- `feat/flutter-athlete` — **Flutter Athlete App** (`mobile_flutter/` — Athlete dashboard, Form Check camera guide & upload, Passport)
+- `feat/nextjs-coach-scout` — **Next.js Coach & Scout Web + Gemini AI** (`web_nextjs/` — Coach & Scout portals + `backend/app/services/llm_service.py`)
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/API_CONTRACT.md](docs/API_CONTRACT.md) before starting.
 

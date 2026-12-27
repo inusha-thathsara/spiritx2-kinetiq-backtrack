@@ -1,6 +1,6 @@
 # Sample Data & Local Test Clips
 
-**Owners:** Raneesha Fernando (`feat/vision-engine`) & Inusha (`feat/backend-core`)
+**Branches:** `feat/vision-engine` & `feat/backend-core`
 
 - Raw video files (`*.mp4`, `*.mov`, etc.) are **gitignored** to keep the repository lightweight.
 - Share `2–3` short `10–15s` straight-lane side-view track clips (`sprint_start` & `running_gait`) via Google Drive / WhatsApp and drop them here locally for testing.

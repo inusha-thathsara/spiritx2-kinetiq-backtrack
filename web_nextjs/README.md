@@ -26,4 +26,4 @@ npm install recharts lucide-react
 - [ ] `/scout/athletes/[id]` — Public-only Track Athlete Passport (NO private injury/ACWR data) + print/PDF export
 - [ ] `/scout/shortlist` — Saved runners & contact request
 
-See [../docs/API_CONTRACT.md](../docs/API_CONTRACT.md) for all endpoints.
+See [../docs/guides/NEXTJS_WEB_AND_LLM.md](../docs/guides/NEXTJS_WEB_AND_LLM.md), [../docs/DESIGN_SYSTEM.md](../docs/DESIGN_SYSTEM.md), and [../docs/API_CONTRACT.md](../docs/API_CONTRACT.md) for full implementation details.

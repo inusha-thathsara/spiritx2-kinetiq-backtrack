@@ -23,7 +23,14 @@ Never commit directly to `main`. Each teammate works on their own branch and ope
 - `feat/flutter-athlete` — **Amanda Ariyawansa** (`mobile_flutter/` — Athlete dashboard, Form Check camera guide & upload, Passport)
 - `feat/nextjs-coach-scout` — **Raneesha Fernando** (`web_nextjs/` — Coach & Scout portals + `backend/app/services/llm_service.py`)
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/API_CONTRACT.md](docs/API_CONTRACT.md) before starting.
+See [CONTRIBUTING.md](CONTRIBUTING.md), [docs/API_CONTRACT.md](docs/API_CONTRACT.md), and [docs/DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md) before starting.
+
+## Module Guides
+- [Shared Design System & Terminology](docs/DESIGN_SYSTEM.md) — colors, Trust Badges, Risk Zones & naming rules for all clients
+- [Session Load Engine & Integration Guide](docs/guides/BACKEND_AND_LOAD.md) — `feat/backend-core` (Madhura Ravishan)
+- [AI Vision & Track Biomechanics Guide](docs/guides/VISION_ENGINE.md) — `feat/vision-engine` (Inusha Thathsara)
+- [Flutter Android App Guide](docs/guides/FLUTTER_ATHLETE.md) — `feat/flutter-athlete` (Amanda Ariyawansa)
+- [Next.js Web App & Gemini AI Guide](docs/guides/NEXTJS_WEB_AND_LLM.md) — `feat/nextjs-coach-scout` (Raneesha Fernando)
 
 ## Quick Start
 

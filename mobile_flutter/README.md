@@ -20,4 +20,4 @@ flutter create . --org lk.moraspirit.kinetiq --platforms android
 - [ ] Form Check Screen (side-view camera guide overlay, `10–15s` record/upload, raw vs. overlay playback, cues, `"Outdated"` >14d badge)
 - [ ] Track Athlete Passport (events `100m`–`1500m`, log meet PBs + proof photo, privacy toggle, trust badges, AI summary)
 
-See [../docs/API_CONTRACT.md](../docs/API_CONTRACT.md) for all endpoints.
+See [../docs/guides/FLUTTER_ATHLETE.md](../docs/guides/FLUTTER_ATHLETE.md), [../docs/DESIGN_SYSTEM.md](../docs/DESIGN_SYSTEM.md), and [../docs/API_CONTRACT.md](../docs/API_CONTRACT.md) for full implementation details.

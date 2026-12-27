@@ -21,12 +21,12 @@ git push -u origin <your-branch>
 Open a Pull Request into `main` on GitHub when a vertical slice works.
 
 ## Branch Ownership
-| Member | Track | Branch | Primary Paths |
-|---|---|---|---|
-| Abeywickramalage Madhura Ravishan Abeywickrama | Session Load Engine & Integration | `feat/backend-core` | `backend/app/core/`, `backend/app/db/`, `backend/app/api/`, `backend/app/services/load_engine.py`, `backend/app/services/storage.py` |
-| Malawige Inusha Thathsara Gunasekara | AI Vision & Track Biomechanics | `feat/vision-engine` | `backend/app/services/vision_engine.py`, `sample_data/` |
-| Amanda Ariyawansa | Flutter Android App (Athlete) | `feat/flutter-athlete` | `mobile_flutter/` |
-| Raneesha Fernando | Next.js Web App (Coach & Scout) + Gemini AI | `feat/nextjs-coach-scout` | `web_nextjs/`, `backend/app/services/llm_service.py` |
+| Member | Track | Branch | Primary Paths | Guide |
+|---|---|---|---|---|
+| Abeywickramalage Madhura Ravishan Abeywickrama | Session Load Engine & Integration | `feat/backend-core` | `backend/app/core/`, `backend/app/db/`, `backend/app/api/`, `backend/app/services/load_engine.py`, `backend/app/services/storage.py` | [Guide](docs/guides/BACKEND_AND_LOAD.md) |
+| Malawige Inusha Thathsara Gunasekara | AI Vision & Track Biomechanics | `feat/vision-engine` | `backend/app/services/vision_engine.py`, `sample_data/` | [Guide](docs/guides/VISION_ENGINE.md) |
+| Amanda Ariyawansa | Flutter Android App (Athlete) | `feat/flutter-athlete` | `mobile_flutter/` | [Guide](docs/guides/FLUTTER_ATHLETE.md) |
+| Raneesha Fernando | Next.js Web App (Coach & Scout) + Gemini AI | `feat/nextjs-coach-scout` | `web_nextjs/`, `backend/app/services/llm_service.py` | [Guide](docs/guides/NEXTJS_WEB_AND_LLM.md) |
 
 ## Commit Convention
 Use short conventional prefixes:

@@ -1,18 +1,18 @@
-# Module Guide — AI Vision & Track Biomechanics
+# Module Guide — AI Vision, Gemini AI & Deployment
 
 **Owner:** Inusha Thathsara  
 **Branch:** `feat/vision-engine`  
-**Paths:** `backend/app/services/vision_engine.py`, `sample_data/`
+**Paths:** `backend/app/services/vision_engine.py`, `backend/app/services/llm_service.py`, `backend/Dockerfile`, `sample_data/`
 
 ---
 
 ## 1. Responsibilities
 1. Build the **MediaPipe Pose Landmarker** (`VIDEO` mode) + **OpenCV** pipeline for straight-lane side-view track clips (`10–15s`).
-2. Compute deterministic joint-angle & gait metrics for the **2 MVP movements**:
-   - `sprint_start` — **Sprint Start & Drive Phase**
-   - `running_gait` — **Running Gait Mechanics**
+2. Prioritize **`running_gait` first** (guaranteed polished MVP), then **`sprint_start`**.
 3. Render browser- and Android-playable **`H.264 MP4`** overlay videos showing the skeleton and highlighted faults.
-4. Provide `2–3` real track test clips locally (keep `.mp4` files **gitignored**; share via Drive/WhatsApp).
+4. Build **`llm_service.py` (Google Gemini API)** with structured JSON outputs, DB caching, and **deterministic template fallback** so rate limits never break demos.
+5. Own **backend Docker / Hugging Face Spaces deployment**, `sample_data/mock_responses/`, cross-team PR reviews, API contract sync, and the live-demo backup laptop.
+6. Start Week 1 development with public/stock side-view track clips, then calibrate thresholds with real teammate track clips in Week 1–2.
 
 ---
 

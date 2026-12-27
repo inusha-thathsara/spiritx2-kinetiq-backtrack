@@ -1,0 +1,42 @@
+{
+  "id": "fc-demo-001",
+  "athlete_id": "ath-demo-001",
+  "movement_type": "running_gait",
+  "raw_video_url": "https://example.supabase.co/storage/v1/object/public/raw-clips/demo-gait-raw.mp4",
+  "overlay_video_url": "https://example.supabase.co/storage/v1/object/public/overlays/demo-gait-overlay.mp4",
+  "form_score": 74,
+  "confidence": 0.89,
+  "angles_json": {
+    "trunk_lean_deg": 14.2,
+    "foot_strike_extension_deg": 18.4,
+    "peak_knee_drive_deg": 82.0,
+    "estimated_cadence_spm": 176
+  },
+  "flags_json": [
+    {
+      "code": "overstriding",
+      "label": "Overstriding at foot strike",
+      "severity": "moderate",
+      "measured_deg": 18.4,
+      "threshold_deg": 10.0,
+      "detail": "Foot lands ahead of hip center with near-straight knee."
+    },
+    {
+      "code": "trunk_collapse",
+      "label": "Forward trunk lean slightly high",
+      "severity": "low",
+      "measured_deg": 14.2,
+      "threshold_deg": 12.0,
+      "detail": "Torso leans slightly forward during upright running phase."
+    }
+  ],
+  "coaching_cues": [
+    "Focus on landing with your foot closer underneath your hips rather than reaching forward.",
+    "Run tall through the hips and keep your gaze steady down the track lane.",
+    "Use short A-skip and wicket drills in warm-ups to build quicker ground contact."
+  ],
+  "quality_warning": null,
+  "trust_tag": "coach_witnessed",
+  "is_outdated": false,
+  "created_at": "2026-12-27T08:30:00Z"
+}

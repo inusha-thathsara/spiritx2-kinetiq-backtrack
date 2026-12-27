@@ -23,10 +23,10 @@ Open a Pull Request into `main` on GitHub when a vertical slice works.
 ## Branch Ownership
 | Member | Track | Branch | Primary Paths | Guide |
 |---|---|---|---|---|
-| Abeywickramalage Madhura Ravishan Abeywickrama | Session Load Engine & Integration | `feat/backend-core` | `backend/app/core/`, `backend/app/db/`, `backend/app/api/`, `backend/app/services/load_engine.py`, `backend/app/services/storage.py` | [Guide](docs/guides/BACKEND_AND_LOAD.md) |
-| Malawige Inusha Thathsara Gunasekara | AI Vision & Track Biomechanics | `feat/vision-engine` | `backend/app/services/vision_engine.py`, `sample_data/` | [Guide](docs/guides/VISION_ENGINE.md) |
+| Abeywickramalage Madhura Ravishan Abeywickrama | Session Load Engine & Core Backend | `feat/backend-core` | `backend/app/core/`, `backend/app/db/`, `backend/app/api/`, `backend/app/services/load_engine.py`, `backend/app/services/storage.py`, `sample_data/seed.py` | [Guide](docs/guides/BACKEND_AND_LOAD.md) |
+| Malawige Inusha Thathsara Gunasekara | AI Vision, Gemini, Deploy & Lead | `feat/vision-engine` | `backend/app/services/vision_engine.py`, `backend/app/services/llm_service.py`, `backend/Dockerfile`, `sample_data/` | [Guide](docs/guides/VISION_ENGINE.md) |
 | Amanda Ariyawansa | Flutter Android App (Athlete) | `feat/flutter-athlete` | `mobile_flutter/` | [Guide](docs/guides/FLUTTER_ATHLETE.md) |
-| Raneesha Fernando | Next.js Web App (Coach & Scout) + Gemini AI | `feat/nextjs-coach-scout` | `web_nextjs/`, `backend/app/services/llm_service.py` | [Guide](docs/guides/NEXTJS_WEB_AND_LLM.md) |
+| Raneesha Fernando | Next.js Web App (Coach & Scout) | `feat/nextjs-coach-scout` | `web_nextjs/` | [Guide](docs/guides/NEXTJS_WEB_AND_LLM.md) |
 
 ## Commit Convention
 Use short conventional prefixes:

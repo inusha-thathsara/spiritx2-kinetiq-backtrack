@@ -1,5 +1,5 @@
 """
-Owner: Madhura Ravishan & Raneesha Fernando
+Owner: Madhura Ravishan (feat/backend-core)
 Populate Supabase PostgreSQL with realistic demo data:
 - 1 Track Coach, 1 External Scout, 8-10 University Track Athletes
 - 4 weeks of coach-logged squad sessions (including Red/Amber/Green ACWR examples)

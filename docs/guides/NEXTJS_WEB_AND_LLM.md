@@ -1,15 +1,18 @@
-# Module Guide — Next.js Web App (Coach & Scout) + Gemini AI
+# Module Guide — Next.js Web App (Coach & Scout)
 
 **Owner:** Raneesha Fernando  
 **Branch:** `feat/nextjs-coach-scout`  
-**Paths:** `web_nextjs/`, `backend/app/services/llm_service.py`
+**Paths:** `web_nextjs/`
 
 ---
 
 ## 1. Responsibilities
 1. Build the **Coach Portal** (`/coach/...`) in Next.js + Tailwind CSS.
 2. Build the **External Scout Portal** (`/scout/...`) showing **public verified data only**.
-3. Build the **Gemini AI service** (`backend/app/services/llm_service.py`) returning structured JSON cues & passport summaries, cached in PostgreSQL.
+3. Deploy the Next.js frontend to **Vercel**.
+4. *(Use `sample_data/mock_responses/` JSON fixtures during Week 1 so UI development is never blocked on the live backend.)*
+
+> **Note:** `backend/app/services/llm_service.py` (Gemini AI) is now owned by Inusha (`feat/vision-engine`). See the contract below for the exact cue/summary fields your UI consumes.
 
 ---
 

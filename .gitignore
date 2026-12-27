@@ -1,0 +1,57 @@
+# --- Environment & Secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Python / FastAPI ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# --- Node / Next.js ---
+node_modules/
+.next/
+out/
+dist/
+build/
+.vercel/
+npm-debug.log*
+yarn-error.log*
+
+# --- Flutter / Dart / Android ---
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+mobile_flutter/build/
+mobile_flutter/android/.gradle/
+mobile_flutter/android/local.properties
+*.apk
+*.aab
+*.ipa
+
+# --- Media / Large Test Videos (keep repo lightweight!) ---
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+!sample_data/.gitkeep
+
+# --- OS & Editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.log

@@ -1,0 +1,21 @@
+# Replace @github-usernames once teammates accept their GitHub repo invites.
+# Default owner
+* @inusha-thathsara
+
+# Backend Core, DB, Privacy & Load Engine (Inusha)
+/backend/app/core/ @inusha-thathsara
+/backend/app/db/ @inusha-thathsara
+/backend/app/api/ @inusha-thathsara
+/backend/app/services/load_engine.py @inusha-thathsara
+/backend/app/services/storage.py @inusha-thathsara
+
+# AI Vision & Track Biomechanics (Raneesha)
+/backend/app/services/vision_engine.py @inusha-thathsara
+/sample_data/ @inusha-thathsara
+
+# Flutter Android Athlete App (Amanda)
+/mobile_flutter/ @inusha-thathsara
+
+# Next.js Coach/Scout Web App & Gemini Service (Madhura)
+/web_nextjs/ @inusha-thathsara
+/backend/app/services/llm_service.py @inusha-thathsara

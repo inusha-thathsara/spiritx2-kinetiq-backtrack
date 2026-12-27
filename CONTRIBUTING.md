@@ -20,13 +20,13 @@ git push -u origin <your-branch>
 ```
 Open a Pull Request into `main` on GitHub when a vertical slice works.
 
-## Branch Ownership (TBD)
-| Track | Branch | Primary Paths |
-|---|---|---|
-| Backend Core & Load Engine | `feat/backend-core` | `backend/app/core/`, `backend/app/db/`, `backend/app/api/`, `backend/app/services/load_engine.py`, `backend/app/services/storage.py` |
-| AI Vision & Track Biomechanics | `feat/vision-engine` | `backend/app/services/vision_engine.py`, `sample_data/` |
-| Flutter Athlete App | `feat/flutter-athlete` | `mobile_flutter/` |
-| Next.js Coach & Scout Web + Gemini AI | `feat/nextjs-coach-scout` | `web_nextjs/`, `backend/app/services/llm_service.py` |
+## Branch Ownership
+| Member | Track | Branch | Primary Paths |
+|---|---|---|---|
+| Abeywickramalage Madhura Ravishan Abeywickrama | Session Load Engine & Integration | `feat/backend-core` | `backend/app/core/`, `backend/app/db/`, `backend/app/api/`, `backend/app/services/load_engine.py`, `backend/app/services/storage.py` |
+| Malawige Inusha Thathsara Gunasekara | AI Vision & Track Biomechanics | `feat/vision-engine` | `backend/app/services/vision_engine.py`, `sample_data/` |
+| Amanda Ariyawansa | Flutter Android App (Athlete) | `feat/flutter-athlete` | `mobile_flutter/` |
+| Raneesha Fernando | Next.js Web App (Coach & Scout) + Gemini AI | `feat/nextjs-coach-scout` | `web_nextjs/`, `backend/app/services/llm_service.py` |
 
 ## Commit Convention
 Use short conventional prefixes:

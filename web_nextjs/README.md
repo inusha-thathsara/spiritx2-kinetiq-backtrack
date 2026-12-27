@@ -1,6 +1,6 @@
 # Web App — Next.js (Coaches & External Scouts)
 
-**Branch:** `feat/nextjs-coach-scout`
+**Owner:** Raneesha Fernando (`feat/nextjs-coach-scout`)
 
 ## Initialize Next.js Project Here
 ```bash

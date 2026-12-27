@@ -1,5 +1,5 @@
 """
-Track: Backend Core & Load Engine / Coach Portal
+Owner: Madhura Ravishan & Raneesha Fernando
 Populate Supabase PostgreSQL with realistic demo data:
 - 1 Track Coach, 1 External Scout, 8-10 University Track Athletes
 - 4 weeks of coach-logged squad sessions (including Red/Amber/Green ACWR examples)

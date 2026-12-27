@@ -1,21 +1,21 @@
-# Assign @github-usernames once work distribution is finalized and teammates join.
+# Replace @inusha-thathsara on teammates' paths once they share their GitHub usernames.
 # Default owner
 * @inusha-thathsara
 
-# Backend Core, DB, Privacy & Load Engine
+# Session Load Engine & Integration (Madhura Ravishan)
 /backend/app/core/ @inusha-thathsara
 /backend/app/db/ @inusha-thathsara
 /backend/app/api/ @inusha-thathsara
 /backend/app/services/load_engine.py @inusha-thathsara
 /backend/app/services/storage.py @inusha-thathsara
 
-# AI Vision & Track Biomechanics
+# AI Vision & Track Biomechanics (Inusha Thathsara)
 /backend/app/services/vision_engine.py @inusha-thathsara
 /sample_data/ @inusha-thathsara
 
-# Flutter Android Athlete App
+# Flutter Android App - Athlete (Amanda Ariyawansa)
 /mobile_flutter/ @inusha-thathsara
 
-# Next.js Coach/Scout Web App & Gemini Service
+# Next.js Web App - Coach & Scout + Gemini AI (Raneesha Fernando)
 /web_nextjs/ @inusha-thathsara
 /backend/app/services/llm_service.py @inusha-thathsara

@@ -40,12 +40,14 @@ mobile_flutter/android/local.properties
 *.aab
 *.ipa
 
-# --- Media / Large Test Videos (keep repo lightweight!) ---
+# --- Media / Large Test Videos & Downloaded Model Weights ---
 *.mp4
 *.mov
 *.avi
 *.mkv
 *.webm
+*.task
+backend/app/services/models/
 !sample_data/.gitkeep
 
 # --- OS & Editor ---

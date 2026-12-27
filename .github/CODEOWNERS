@@ -2,20 +2,21 @@
 # Default owner
 * @inusha-thathsara
 
-# Session Load Engine & Integration (Madhura Ravishan)
+# Session Load Engine & Core Backend (Madhura Ravishan)
 /backend/app/core/ @inusha-thathsara
 /backend/app/db/ @inusha-thathsara
 /backend/app/api/ @inusha-thathsara
 /backend/app/services/load_engine.py @inusha-thathsara
 /backend/app/services/storage.py @inusha-thathsara
 
-# AI Vision & Track Biomechanics (Inusha Thathsara)
+# AI Vision, Gemini, Docker Deploy & Sample Data (Inusha Thathsara)
 /backend/app/services/vision_engine.py @inusha-thathsara
+/backend/app/services/llm_service.py @inusha-thathsara
+/backend/Dockerfile @inusha-thathsara
 /sample_data/ @inusha-thathsara
 
 # Flutter Android App - Athlete (Amanda Ariyawansa)
 /mobile_flutter/ @inusha-thathsara
 
-# Next.js Web App - Coach & Scout + Gemini AI (Raneesha Fernando)
+# Next.js Web App - Coach & Scout (Raneesha Fernando)
 /web_nextjs/ @inusha-thathsara
-/backend/app/services/llm_service.py @inusha-thathsara

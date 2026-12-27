@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-12-27T09:00:00Z",
+  "athletes": [
+    {
+      "athlete_id": "ath-demo-001",
+      "name": "Kasun Perera",
+      "events": ["100m", "200m"],
+      "acute_load_7d": 5400.0,
+      "chronic_weekly_avg_28d": 3400.0,
+      "acwr": 1.59,
+      "risk_zone": "red",
+      "readiness_score": 48,
+      "active_gait_flags": [
+        {
+          "code": "overstriding",
+          "label": "Overstriding at foot strike",
+          "severity": "moderate",
+          "age_days": 2,
+          "decay_weight": 0.87
+        }
+      ],
+      "risk_reasons": [
+        "+35% weekly sprint volume spike (ACWR 1.59)",
+        "Active moderate overstriding flag (2 days ago)"
+      ]
+    },
+    {
+      "athlete_id": "ath-demo-002",
+      "name": "Nethmi Silva",
+      "events": ["400m"],
+      "acute_load_7d": 4100.0,
+      "chronic_weekly_avg_28d": 2950.0,
+      "acwr": 1.39,
+      "risk_zone": "amber",
+      "readiness_score": 71,
+      "active_gait_flags": [],
+      "risk_reasons": [
+        "Rising acute load (ACWR 1.39 — monitor next session)"
+      ]
+    },
+    {
+      "athlete_id": "ath-demo-003",
+      "name": "Sahan Jayawardena",
+      "events": ["800m", "1500m"],
+      "acute_load_7d": 6200.0,
+      "chronic_weekly_avg_28d": 6000.0,
+      "acwr": 1.03,
+      "risk_zone": "green",
+      "readiness_score": 91,
+      "active_gait_flags": [],
+      "risk_reasons": []
+    }
+  ]
+}

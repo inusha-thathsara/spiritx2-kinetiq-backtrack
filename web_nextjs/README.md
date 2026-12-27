@@ -2,6 +2,8 @@
 
 **Owner:** Raneesha Fernando (`feat/nextjs-coach-scout`)
 
+*(Tip: Start Week 1 UI work immediately using the mock payloads in `../sample_data/mock_responses/`.)*
+
 ## Initialize Next.js Project Here
 ```bash
 cd web_nextjs

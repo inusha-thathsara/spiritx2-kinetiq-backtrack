@@ -2,6 +2,8 @@
 
 **Owner:** Amanda Ariyawansa (`feat/flutter-athlete`)
 
+*(Tip: Start Week 1 UI work immediately using the mock payloads in `../sample_data/mock_responses/`.)*
+
 ## Initialize Flutter Project Here
 ```bash
 cd mobile_flutter

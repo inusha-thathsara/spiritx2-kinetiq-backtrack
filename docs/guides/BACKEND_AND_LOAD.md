@@ -11,7 +11,7 @@
 2. **Auth & Security:** Password hashing (`bcrypt`), JWT tokens, RBAC guards (`require_athlete`, `require_coach`, `require_scout`).
 3. **2-Layer Privacy Enforcement:** Guarantee `/api/scout/**` **never** returns private fields (`load_score`, `acwr`, `risk_zone`, `readiness_score`, `flags_json`, `coaching_cues`).
 4. **Session Load Engine (`load_engine.py`):** ACWR + weekly spike calculation + 14-day clip freshness decay.
-5. **Integration & Deployment:** Wire `vision_engine.py` (Inusha) and `llm_service.py` (Raneesha) into the FastAPI routes, keep `/docs` updated, and maintain `seed.py`.
+5. **Integration Prep:** Keep Swagger `/docs` updated, maintain `seed.py`, and coordinate API wiring with Inusha (`vision_engine.py`, `llm_service.py`, Docker/HF Spaces deployment).
 
 ---
 

@@ -516,9 +516,9 @@ def _render_overlay_video(
     writer = cv2.VideoWriter(str(temp_path), fourcc, eff_fps, (out_w, out_h))
 
     has_flags = len(flags) > 0
-    bone_color = (139, 124, 14)   # BGR for #0E7C8B Accent Teal
+    bone_color = (245, 240, 240)  # High-contrast warm white (visible on red synthetic tracks)
     joint_color = (44, 167, 212)  # BGR for #D4A72C Gold
-    warn_color = (28, 28, 185)    # BGR for Red warning
+    warn_color = (28, 28, 185)    # BGR for #B91C1C High-Risk Red
 
     raw_idx = 0
     idx = 0
@@ -546,8 +546,8 @@ def _render_overlay_video(
                         c = warn_color if (has_flags and j in (L_KNEE, R_KNEE, L_ANKLE, R_ANKLE)) else joint_color
                         cv2.circle(frame, pts[j], 5, c, -1, cv2.LINE_AA)
 
-            # Top HUD banner
-            cv2.rectangle(frame, (0, 0), (out_w, 42), (67, 54, 21), -1)  # #153643 Navy
+            # Top HUD banner — MoraSpirit Maroon (#6B0F1A -> BGR 26, 15, 107)
+            cv2.rectangle(frame, (0, 0), (out_w, 42), (26, 15, 107), -1)
             hud = f"KinetiQ Form Check | {movement_type} | Score: {form_score}/100"
             if has_flags:
                 hud += f" | Flags: {len(flags)}"

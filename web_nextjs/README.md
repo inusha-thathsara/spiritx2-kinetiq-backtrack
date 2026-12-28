@@ -11,11 +11,13 @@ npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir
 npm install recharts lucide-react
 ```
 
-## Color Palette (Match Flutter App)
-- Primary Dark Navy: `#153643`
-- Accent Teal: `#0E7C8B`
-- Soft Teal Surface: `#F1F9FA`
-- Gold (`Organizer-Verified`): `#D4A72C`
+## Color Palette (MoraSpirit Maroon — Match Flutter App)
+- Primary MoraSpirit Maroon: `#6B0F1A` (`Deep Burgundy`: `#4A0A12`)
+- Light Background / Cards: `#FBF7F7` / `#FFFFFF`
+- Soft Maroon Surface: `#F7EDED`
+- Dark Mode BG / Cards: `#1C090B` / `#2A1013`
+- High Risk (Alerts ONLY): `#FEE2E2` / `#B91C1C`
+- Coach-Verified Teal: `#0E7C8B` · Organizer-Verified Gold: `#D4A72C`
 
 ## Core Routes Checklist
 ### Coach Portal (`/coach/...`)

@@ -10,13 +10,11 @@ cd mobile_flutter
 flutter create . --org lk.moraspirit.kinetiq --platforms android
 ```
 
-## Color Palette (MoraSpirit Maroon — Match Web App)
-- Primary MoraSpirit Maroon: `#6B0F1A` (`Deep Burgundy`: `#4A0A12`)
-- Light Background / Cards: `#FBF7F7` / `#FFFFFF`
-- Soft Maroon Surface: `#F7EDED`
-- Dark Mode BG / Cards: `#1C090B` / `#2A1013`
-- High Risk (Alerts ONLY): `#FEE2E2` / `#B91C1C`
-- Coach-Verified Teal: `#0E7C8B` · Organizer-Verified Gold: `#D4A72C`
+## Color Palette (KinetiQ × MoraSpirit — Match Web App)
+- Light Mode (65/20/10/5): BG `#FAF8F6` · Cards `#FFFFFF` · Cream `#FFFBEB` · Text `#1F0A0C` / `#6E5558` · Maroon `#6B0F1A` · Crimson `#B20016` · Gold `#F59E0B` / `#FEF08A`
+- Dark Mode: BG `#140507` · Cards `#1F0B0E` / `#2A1115` · Text `#FFFFFF` / `#C7B0B3` · Crimson `#A11D2D` / `#D91A2A` · Gold `#FBBF24`
+- Status (Alerts ONLY): Optimal `#EEF6EC`/`#166534` · Caution `#FEF3C7`/`#B45309` · High Risk `#FEE2E2`/`#B91C1C`
+- Coach-Verified Teal: `#0E7C8B` *(see `../docs/DESIGN_SYSTEM.md` for Dark status colors & rules)*
 
 ## Core Screens Checklist
 - [ ] Login / Register (Athlete role) & secure JWT storage

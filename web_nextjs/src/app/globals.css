@@ -1,0 +1,108 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  /* Light Mode — Surfaces & Base (65%) */
+  --color-light-surface: #FAF8F6;
+  --color-light-surface-container: #FFFFFF;
+  --color-light-surface-container-low: #FFFBEB;
+  --color-light-outline: #E6D8DA;
+
+  /* Light Mode — Typography (20%) */
+  --color-light-on-surface: #1F0A0C;
+  --color-light-on-surface-variant: #6E5558;
+
+  /* Light Mode — Brand & Accents (10%) */
+  --color-light-primary: #6B0F1A;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-secondary: #B20016;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-accent-gold: #F59E0B;
+  --color-light-accent-gold-soft: #FEF08A;
+
+  /* Light Mode — Status Badges (5%, Coach/Athlete only for Risk Zones) */
+  --color-light-optimal-bg: #EEF6EC;
+  --color-light-optimal-text: #166534;
+  --color-light-caution-bg: #FEF3C7;
+  --color-light-caution-text: #B45309;
+  --color-light-high-risk-bg: #FEE2E2;
+  --color-light-high-risk-text: #B91C1C;
+
+  /* Trust Badge Tokens (consistent across Flutter & Next.js) */
+  --color-trust-self-bg: #EEF2F5;
+  --color-trust-self-text: #4D6670;
+  --color-trust-coach-bg: #E6F3F5;
+  --color-trust-coach-text: #0E7C8B;
+  --color-trust-organizer-bg: #FEF08A;
+  --color-trust-organizer-text: #92400E;
+  --color-trust-witnessed-bg: #EEF6EC;
+  --color-trust-witnessed-text: #166534;
+
+  /* Dark Mode — Surfaces & Base (65%) */
+  --color-dark-surface: #140507;
+  --color-dark-surface-container: #1F0B0E;
+  --color-dark-surface-container-low: #2A1115;
+  --color-dark-outline: #3A191E;
+
+  /* Dark Mode — Typography (20%) */
+  --color-dark-on-surface: #FFFFFF;
+  --color-dark-on-surface-variant: #C7B0B3;
+
+  /* Dark Mode — Brand & Accents (10%) */
+  --color-dark-primary: #A11D2D;
+  --color-dark-on-primary: #FFFFFF;
+  --color-dark-secondary: #D91A2A;
+  --color-dark-on-secondary: #FFFFFF;
+  --color-dark-accent-gold: #FBBF24;
+  --color-dark-accent-gold-soft: #FEF08A;
+
+  /* Dark Mode — Status Badges (5%, Coach/Athlete only for Risk Zones) */
+  --color-dark-optimal-bg: #0F2E1E;
+  --color-dark-optimal-text: #4ADE80;
+  --color-dark-caution-bg: #33270B;
+  --color-dark-caution-text: #FBBF24;
+  --color-dark-high-risk-bg: #3A1519;
+  --color-dark-high-risk-text: #F87171;
+
+  --font-display: var(--font-archivo), "Archivo", sans-serif;
+  --font-headline: var(--font-archivo), "Archivo", sans-serif;
+  --font-title: var(--font-reddit-sans), "Reddit Sans", sans-serif;
+  --font-body: var(--font-reddit-sans), "Reddit Sans", sans-serif;
+  --font-label: var(--font-reddit-sans), "Reddit Sans", sans-serif;
+  --font-mono: var(--font-source-code-pro), "Source Code Pro", monospace;
+}
+
+@layer base {
+  html {
+    background-color: #FAF8F6;
+    color: #1F0A0C;
+  }
+
+  html.dark {
+    background-color: #140507;
+    color: #FFFFFF;
+  }
+
+  body {
+    font-family: var(--font-reddit-sans), "Reddit Sans", sans-serif;
+  }
+}
+
+@media print {
+  header,
+  nav,
+  [role="tablist"],
+  .no-print {
+    display: none !important;
+  }
+
+  html,
+  body {
+    background: #FFFFFF !important;
+    color: #1F0A0C !important;
+  }
+
+  @page {
+    margin: 12mm;
+  }
+}

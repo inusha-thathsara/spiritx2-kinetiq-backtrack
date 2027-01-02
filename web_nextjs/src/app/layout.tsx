@@ -26,18 +26,18 @@ const sourceCodePro = Source_Code_Pro({
 export const metadata: Metadata = {
   title: 'KinetiQ — University Track Analytics',
   description:
-    'University track analytics platform with Coach Readiness Dashboard, Scout Talent Discovery Portal, and Athlete Form Check & Passport.',
+    'KinetiQ Coach Readiness Dashboard and External Scout Talent Discovery Portal for university track & field.',
   openGraph: {
     title: 'KinetiQ — University Track Analytics',
     description:
-      'University track analytics platform with Coach Readiness Dashboard, Scout Talent Discovery Portal, and Athlete Form Check & Passport.',
+      'Coach Readiness Dashboard, Session Load Guard, Form Check, and Public Verified Track Athlete Passports.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'KinetiQ — University Track Analytics',
     description:
-      'University track analytics platform with Coach Readiness Dashboard, Scout Talent Discovery Portal, and Athlete Form Check & Passport.',
+      'Coach Readiness Dashboard, Session Load Guard, Form Check, and Public Verified Track Athlete Passports.',
   },
 };
 
@@ -66,7 +66,7 @@ export default function RootLayout({
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
       <body
-        className="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased transition-colors duration-150"
+        className="min-h-screen bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased transition-colors duration-150"
         suppressHydrationWarning
       >
         {children}
